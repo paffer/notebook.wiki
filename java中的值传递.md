@@ -1,4 +1,4 @@
-public class TestFunction {
+`public class TestFunction {
 
 	public static void function(Function fct1) {
 		
@@ -20,15 +20,15 @@ public class TestFunction {
 class Function {
 	public int i = 10;
 	
-}
+}`
 
 result：
-‘10
+10
 100
-’
 
-‘
-public class TestFunction {
+
+
+`public class TestFunction {
 
 	public static void main(String args[]) {
 		
@@ -56,7 +56,7 @@ public class TestFunction {
 class Function {
 	public int i = 10;
 	
-}’
+}`
 
 result：
 ‘
