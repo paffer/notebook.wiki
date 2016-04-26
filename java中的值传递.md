@@ -1,4 +1,4 @@
-‘public class TestFunction {
+public class TestFunction {
 
 	public static void function(Function fct1) {
 		
@@ -20,7 +20,7 @@
 class Function {
 	public int i = 10;
 	
-}’
+}
 
 result：
 ‘10
