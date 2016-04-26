@@ -57,6 +57,7 @@ class Function {
 	public int i = 10;
 	
 }’
+
 result：
 ‘
 200
